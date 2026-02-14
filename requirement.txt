@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+playwright
+beautifulsoup4
+lxml
+requests
+python-dateutil
+pytz
